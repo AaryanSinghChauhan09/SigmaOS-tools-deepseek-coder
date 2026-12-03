@@ -2,8 +2,8 @@
 name = "sigmaos_tools_deepseek_coder"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS tools-deepseek-coder component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS tools-deepseek-coder component SigmaOS-native component"
 
 [lib]
 name = "sigmaos_tools_deepseek_coder"
