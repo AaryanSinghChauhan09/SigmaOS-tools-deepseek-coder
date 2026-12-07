@@ -75,7 +75,9 @@ impl CoderSession {
     }
 
     pub fn add_message(&mut self, message: Message) -> Result<(), CoderError> {
-        if message.content.trim().is_empty() { return Err(CoderError::EmptyContent); }
+        if message.content.trim().is_empty() {
+            return Err(CoderError::EmptyContent);
+        }
         let id = message.id.clone();
         if self.messages.contains_key(&id) {
             return Err(CoderError::DuplicateMessage(id.clone()));
@@ -85,14 +87,21 @@ impl CoderSession {
     }
 
     pub fn request_completion(&mut self, request: CompletionRequest) -> Result<(), CoderError> {
-        if request.temperature < 0.0 || request.temperature > 2.0 { return Err(CoderError::InvalidTemperature); }
-        self.completions.insert(request.id, "Mock completion".into());
+        if request.temperature < 0.0 || request.temperature > 2.0 {
+            return Err(CoderError::InvalidTemperature);
+        }
+        self.completions
+            .insert(request.id, "Mock completion".into());
         Ok(())
     }
 
-    pub fn message_count(&self) -> usize { self.messages.len() }
+    pub fn message_count(&self) -> usize {
+        self.messages.len()
+    }
 
-    pub fn messages(&self) -> Vec<&Message> { self.messages.values().collect() }
+    pub fn messages(&self) -> Vec<&Message> {
+        self.messages.values().collect()
+    }
 }
 
 #[cfg(test)]
@@ -109,7 +118,11 @@ mod tests {
     #[test]
     fn test_add_message_aaa() {
         let mut s = CoderSession::new("My Session");
-        let m = Message { id: "m1".into(), role: MessageRole::User, content: "Hello".into() };
+        let m = Message {
+            id: "m1".into(),
+            role: MessageRole::User,
+            content: "Hello".into(),
+        };
         s.add_message(m).unwrap();
         assert_eq!(s.message_count(), 1);
     }
@@ -117,23 +130,40 @@ mod tests {
     #[test]
     fn test_empty_content_rejected_aaa() {
         let mut s = CoderSession::new("My Session");
-        let m = Message { id: "x".into(), role: MessageRole::User, content: "".into() };
+        let m = Message {
+            id: "x".into(),
+            role: MessageRole::User,
+            content: "".into(),
+        };
         assert!(s.add_message(m).is_err());
     }
 
     #[test]
     fn test_invalid_temperature_rejected_aaa() {
         let mut s = CoderSession::new("My Session");
-        let r = CompletionRequest { id: "x".into(), model: ModelType::DeepSeekCoder, max_tokens: 100, temperature: 3.0 };
+        let r = CompletionRequest {
+            id: "x".into(),
+            model: ModelType::DeepSeekCoder,
+            max_tokens: 100,
+            temperature: 3.0,
+        };
         assert!(s.request_completion(r).is_err());
     }
 
     #[test]
     fn test_duplicate_rejected_aaa() {
         let mut s = CoderSession::new("My Session");
-        let m = Message { id: "x".into(), role: MessageRole::User, content: "X".into() };
+        let m = Message {
+            id: "x".into(),
+            role: MessageRole::User,
+            content: "X".into(),
+        };
         s.add_message(m).unwrap();
-        let m2 = Message { id: "x".into(), role: MessageRole::User, content: "X".into() };
+        let m2 = Message {
+            id: "x".into(),
+            role: MessageRole::User,
+            content: "X".into(),
+        };
         assert!(s.add_message(m2).is_err());
     }
 }
