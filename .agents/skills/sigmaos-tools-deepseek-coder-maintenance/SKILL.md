@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-deepseek-coder-maintenance
-description: Maintain SigmaOS-tools-deepseek-coder (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-tools-deepseek-coder (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-tools-deepseek-coder Maintenance & Parity Skill
