@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** deepseek-coder-adapter, code-generation-pipeline
+- **Provides:** `deepseek-coder-adapter`, `code-generation-pipeline`
 - **Maturity:** Production
 - **Language:** rust
 
