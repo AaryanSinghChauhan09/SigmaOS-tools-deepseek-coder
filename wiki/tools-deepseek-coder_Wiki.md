@@ -1,6 +1,6 @@
 # SigmaOS-tools-deepseek-coder Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Component contract
 
