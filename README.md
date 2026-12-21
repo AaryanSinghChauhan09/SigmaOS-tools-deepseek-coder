@@ -6,6 +6,10 @@
 - **Tests:** `tests/` present
 - **Provides:** `deepseek-coder-adapter`, `code-generation-pipeline`
 
+## Status
+
+**consolidated**
+
 ## Next milestone
 
 Ecosystem integration
