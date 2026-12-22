@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `deepseek-coder-adapter`, `code-generation-pipeline`
+- **Provides:** deepseek-coder-adapter, code-generation-pipeline
 - **Consolidation / Suite Status:** Consolidated into suite `developer_tools` (`SigmaOS-dev-tools`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)
