@@ -3,7 +3,7 @@ name = "sigmaos_tools_deepseek_coder"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS tools-deepseek-coder component SigmaOS-native component"
+description = "DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)"
 
 [lib]
 name = "sigmaos_tools_deepseek_coder"

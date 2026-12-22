@@ -1,6 +1,6 @@
 # SigmaOS-tools-deepseek-coder
 
-- **Description:** > DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 1 source file(s), ~307 non-empty LOC
 - **Tests:** `tests/` present

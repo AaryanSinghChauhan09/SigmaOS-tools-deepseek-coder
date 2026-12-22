@@ -3,7 +3,7 @@ name = "SigmaOS-tools-deepseek-coder"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "> DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem"
+description = "DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)"
 upstream = []
 
 [contract]

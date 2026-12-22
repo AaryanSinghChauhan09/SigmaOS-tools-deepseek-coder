@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-tools-deepseek-coder
-- **Description:** > DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)
 - **Implementation:** Rust — 2 source file(s), ~320 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** `tests/` present · **CI workflows:** 1
