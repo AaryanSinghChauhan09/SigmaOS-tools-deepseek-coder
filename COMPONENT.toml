@@ -4,6 +4,7 @@ tier = 3
 stability = "stable"
 language = "rust"
 description = "DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
