@@ -1,7 +1,7 @@
 # SigmaOS-tools-deepseek-coder
 
 - **Description:** DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~307 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `deepseek-coder-adapter`, `code-generation-pipeline`
@@ -29,7 +29,7 @@ cargo run --release --
 ## What's next
 
 - Declared next milestone: Ecosystem integration
-- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
